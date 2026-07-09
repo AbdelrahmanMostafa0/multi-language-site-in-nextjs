@@ -1,0 +1,27 @@
+{
+  "home": {
+    "title": "Je crée des sites web",
+    "subtitle": "Une démo minimale d'un site Next.js multilingue — essayez le sélecteur de langue ci-dessus.",
+    "cta": "En savoir plus"
+  },
+  "nav": {
+    "about": "À propos",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "À propos de ce projet",
+    "body": "Ce site est l'implémentation compagnon de l'article « Créer un site multilingue avec Next.js ». Parcourez le code, essayez le sélecteur de langue ci-dessus, et découvrez les patterns en action.",
+    "articleCta": "Lire l'article"
+  },
+  "contact": {
+    "title": "Contact",
+    "labels": {
+      "emailLabel": "E-mail"
+    },
+    "submit": "Envoyer"
+  },
+  "footer": {
+    "tagline": "Implémentation compagnon de l'article."
+  }
+}

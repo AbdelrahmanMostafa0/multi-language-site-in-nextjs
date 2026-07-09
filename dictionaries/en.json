@@ -1,0 +1,27 @@
+{
+  "home": {
+    "title": "I build web things",
+    "subtitle": "A minimal demo of a multi-language Next.js site — switch languages above to see it in action.",
+    "cta": "Learn more"
+  },
+  "nav": {
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About this project",
+    "body": "This site is the companion implementation for the blog post “Building a Multi-Language Site in Next.js.” Browse the code, try the language switcher above, and see the patterns in action.",
+    "articleCta": "Read the article"
+  },
+  "contact": {
+    "title": "Contact",
+    "labels": {
+      "emailLabel": "Email"
+    },
+    "submit": "Send"
+  },
+  "footer": {
+    "tagline": "Companion implementation for the article."
+  }
+}
